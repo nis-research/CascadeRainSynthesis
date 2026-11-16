@@ -197,6 +197,8 @@ We generated rainy versions of Cityscapes at **10 different intensity levels**:
 
 Each intensity level represents a different degree of synthetic rain and wet-weather effects, enabling evaluation of computer vision models under progressively more severe weather conditions.
 
+**Dataset availability**: We are currently preparing the Cityscapes-CascadeRS dataset for publication through the official Cityscapes website. The dataset will include all ten rain intensity levels. Coming soon!
+
 ### 2. Cityscapes with Mixed Rain Intensity
 
 We additionally generated a mixed dataset containing:
